@@ -1,0 +1,16 @@
+# Result tables belong on Zenodo, not in this repo.
+*.parquet
+*.bw
+*.bam
+*.bai
+*.sif
+
+# Any locally-regenerated intermediate/result table (all result tables
+# belong on Zenodo, not in this repo — see README.md).
+*.tsv
+*.tsv.gz
+results/
+
+__pycache__/
+*.pyc
+.DS_Store
